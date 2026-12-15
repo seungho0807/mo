@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-orange: #FF9D50;
+  --color-brand-cream: #FFF9D8;
+  --color-brand-aqua: #1DCED8;
+  --color-brand-mint: #55E07E;
+
+  --color-light-primary: #944B00;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #FF9D50;
+  --color-light-on-primary-container: #4F2500;
+
+  --color-light-secondary: #00696F;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #1DCED8;
+  --color-light-on-secondary-container: #00373A;
+
+  --color-light-tertiary: #006D31;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #55E07E;
+  --color-light-on-tertiary-container: #003916;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #FFF9D8;
+  --color-light-on-background: #1E1C08;
+  --color-light-surface: #FFF9D8;
+  --color-light-surface-dim: #E0DBBB;
+  --color-light-surface-bright: #FFFDF1;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FAF4D4;
+  --color-light-surface-container: #F4EFCE;
+  --color-light-surface-container-high: #EFE9C9;
+  --color-light-surface-container-highest: #E9E3C3;
+  --color-light-on-surface: #1E1C08;
+  --color-light-surface-variant: #F7DECE;
+  --color-light-on-surface-variant: #544338;
+  --color-light-outline: #877366;
+  --color-light-outline-variant: #DAC2B3;
+
+  --font-display: "Plus Jakarta Sans", "Noto Sans KR", sans-serif;
+  --font-headline: "Plus Jakarta Sans", "Noto Sans KR", sans-serif;
+  --font-title: "Plus Jakarta Sans", "Noto Sans KR", sans-serif;
+  --font-body: "Plus Jakarta Sans", "Noto Sans KR", sans-serif;
+  --font-label: "Plus Jakarta Sans", "Noto Sans KR", sans-serif;
+  --font-mono: "JetBrains Mono", "Noto Sans KR", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 28px;
+  --spacing-page-margin: 16px;
+}
+
+body {
+  word-break: keep-all;
+  letter-spacing: -0.015em;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+@keyframes cardPop {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-card-pop {
+  animation: cardPop 240ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-card-pop {
+    animation: none;
+  }
+}

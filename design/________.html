@@ -1,0 +1,299 @@
+<!DOCTYPE html><html lang="ko"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>오늘 뭐 먹지? — 모 먹지?</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="81a5e30410021eab===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-orange': '#FF9D50',
+        'brand-cream': '#FFF9D8',
+        'brand-aqua': '#1DCED8',
+        'brand-mint': '#55E07E',
+        'light-primary': '#944B00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FF9D50',
+        'light-on-primary-container': '#4F2500',
+        'light-secondary': '#00696F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#1DCED8',
+        'light-on-secondary-container': '#00373A',
+        'light-tertiary': '#006D31',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#55E07E',
+        'light-on-tertiary-container': '#003916',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF9D8',
+        'light-on-background': '#1E1C08',
+        'light-surface': '#FFF9D8',
+        'light-surface-dim': '#E0DBBB',
+        'light-surface-bright': '#FFFDF1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF4D4',
+        'light-surface-container': '#F4EFCE',
+        'light-surface-container-high': '#EFE9C9',
+        'light-surface-container-highest': '#E9E3C3',
+        'light-on-surface': '#1E1C08',
+        'light-surface-variant': '#F7DECE',
+        'light-on-surface-variant': '#544338',
+        'light-outline': '#877366',
+        'light-outline-variant': '#DAC2B3',
+        'dark-primary': '#FFC49B',
+        'dark-on-primary': '#4F2500',
+        'dark-primary-container': '#FF9D50',
+        'dark-on-primary-container': '#4F2500',
+        'dark-secondary': '#45E3ED',
+        'dark-on-secondary': '#00373A',
+        'dark-secondary-container': '#1DCED8',
+        'dark-on-secondary-container': '#00373A',
+        'dark-tertiary': '#60EA87',
+        'dark-on-tertiary': '#003916',
+        'dark-tertiary-container': '#55E07E',
+        'dark-on-tertiary-container': '#003916',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#161403',
+        'dark-on-background': '#E9E3C3',
+        'dark-surface': '#161403',
+        'dark-surface-dim': '#161403',
+        'dark-surface-bright': '#3C3A23',
+        'dark-surface-container-lowest': '#100F01',
+        'dark-surface-container-low': '#1E1C08',
+        'dark-surface-container': '#22200C',
+        'dark-surface-container-high': '#2D2B15',
+        'dark-surface-container-highest': '#38351F',
+        'dark-on-surface': '#E9E3C3',
+        'dark-surface-variant': '#544338',
+        'dark-on-surface-variant': '#DAC2B3',
+        'dark-outline': '#A28C7F',
+        'dark-outline-variant': '#544338',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Boogaloo"', 'sans-serif'],
+        'headline': ['"Boogaloo"', 'sans-serif'],
+        'title': ['"Capriola"', 'sans-serif'],
+        'body': ['"Capriola"', 'sans-serif'],
+        'label': ['"Capriola"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'card-pop': '240ms',
+        'surface-enter': '260ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-pop': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-pop': 'cubic-bezier(0.2, 0.8, 0.2, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Boogaloo&amp;family=Capriola&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto flex flex-col bg-light-surface relative pb-24">
+
+    <!-- Shared App Shell Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b-2 border-light-on-surface px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-9 h-9 rounded-full bg-light-primary-container border-2 border-light-on-surface flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md text-light-on-primary-container" aria-hidden="true">restaurant</span>
+        </div>
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">모 먹지?</span>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-tertiary-container text-light-on-tertiary-container border-2 border-light-on-surface">
+          <span class="material-symbols-outlined text-label-sm" aria-hidden="true">workspace_premium</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">동네 미식가</span>
+        </span>
+        <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border-2 border-light-on-surface tabular-nums">
+          <span class="material-symbols-outlined text-label-sm text-light-primary" aria-hidden="true">bolt</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">4/5</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- Main Recommendation Stage -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Mood / Situation Selector -->
+      <section class="flex flex-col gap-gutter-sm">
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">지금 기분이나 상황은?</h1>
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <!-- COMPONENT: chip-filter-selected -->
+          <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" data-mood="solo" class="mood-chip inline-flex items-center px-gutter-lg py-gutter-sm rounded-full bg-light-secondary-container text-light-on-secondary-container border-2 border-light-on-surface shadow-[0_2px_0_0_#1E1C08]">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">혼밥</span>
+          </button>
+
+          <!-- COMPONENT: chip-action -->
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" type="button" data-mood="night" class="mood-chip inline-flex items-center px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border-2 border-light-on-surface">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">야식</span>
+          </button>
+
+          <!-- COMPONENT: chip-action -->
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" type="button" data-mood="spicy" class="mood-chip inline-flex items-center px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border-2 border-light-on-surface">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">매콤한 거</span>
+          </button>
+
+          <!-- COMPONENT: chip-action -->
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" type="button" data-mood="sweet" class="mood-chip inline-flex items-center px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border-2 border-light-on-surface">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">달달한 거</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Recommended Menu Result Card -->
+      <!-- COMPONENT: card-elevated -->
+      <article id="recommend-card" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-xl bg-light-surface-container-lowest border-2 border-light-on-surface shadow-[0_6px_0_0_#1E1C08] p-gutter-lg flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <span id="rec-badge" data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-on-surface">혼밥 맞춤 추천</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">매칭률 96%</span>
+        </header>
+
+        <div class="w-full h-48 rounded-lg bg-light-surface-container-low border-2 border-light-on-surface overflow-hidden">
+          <img id="rec-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBYOpANKlWiquA4LL2oNpwlKqCp8MfRHo6BJk1Hh_D2RjOjyDkQKJA-ZBLJpvKKcQNRFsdUgCeqterBEvi1aaNMfshxK9KsA3CQbFhdbrfzVO-ZqTf8son6GdKd0l-v3jqJtCBNai5xu0bIBdRpnkUlTNHgsEK2Zcm0yRe-__6GaFzdwzkPhT0xEgyjXbgxsho4Ctesw4fWgPC6aghCpbXZ1lHaLrwBhlZK1g_xzjKh1Q6c3Q" alt="돈코츠 라멘" class="w-full h-full object-cover" data-stitch-original-src="48b9d07f61bf68a9===../../images/food_ramen.jpg">
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 id="rec-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">진한 돈코츠 라멘</h2>
+          <p id="rec-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            도감에 수집된 메뉴 중 지금 상황에 가장 잘 어울리는 따끈한 한 그릇이에요.
+          </p>
+        </div>
+
+        <div id="confirm-banner" class="hidden rounded-md bg-light-tertiary-container text-light-on-tertiary-container border-2 border-light-on-surface p-gutter-md flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">오늘의 메뉴로 확정되었어요! 맛있게 드세요!</span>
+        </div>
+      </article>
+
+      <!-- Action Buttons -->
+      <div class="flex flex-col gap-gutter-md">
+        <!-- COMPONENT: button-with-icon -->
+        <button id="btn-confirm" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-tertiary-container text-light-on-tertiary-container border-2 border-light-on-surface shadow-[0_3px_0_0_#1E1C08] active:translate-y-0.5 active:shadow-none transition-transform duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">오늘의 메뉴 확정!</span>
+        </button>
+
+        <!-- COMPONENT: button-primary -->
+        <button id="btn-reroll" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-primary-container text-light-on-primary-container border-2 border-light-on-surface shadow-[0_3px_0_0_#1E1C08] active:translate-y-0.5 active:shadow-none transition-transform duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">refresh</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">다른 메뉴 다시 뽑기</span>
+        </button>
+      </div>
+
+    </main>
+
+    <!-- Shared Bottom Navigation -->
+    <nav aria-label="메인 내비게이션" class="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t-2 border-light-on-surface px-page-margin py-gutter-sm">
+      <div class="grid grid-cols-3 gap-gutter-sm items-center">
+        <a href="../home-explore/HomeExplore.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">explore</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">탐험</span>
+        </a>
+        <a href="../food-encyclopedia/FoodEncyclopedia.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu_book</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">도감</span>
+        </a>
+        <a href="../what-to-eat/WhatToEat.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md bg-light-tertiary-container text-light-on-tertiary-container border-2 border-light-on-surface">
+          <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">casino</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">오늘 뭐 먹지?</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script data-stitch-original-script="48b9d07f61bf68a9===../../images/food_ramen.jpg|||a37cda3f3a8a3a1f===../../images/food_burger.jpg|||67e584a0a89f2ce4===../../images/food_tteokbokki.jpg|||3384e26863a3dbcd===../../images/food_bingsu.jpg">
+    const menus = {
+      solo: { title: "진한 돈코츠 라멘", badge: "혼밥 맞춤 추천", img: "https://lh3.googleusercontent.com/aida/ALJJyrBYOpANKlWiquA4LL2oNpwlKqCp8MfRHo6BJk1Hh_D2RjOjyDkQKJA-ZBLJpvKKcQNRFsdUgCeqterBEvi1aaNMfshxK9KsA3CQbFhdbrfzVO-ZqTf8son6GdKd0l-v3jqJtCBNai5xu0bIBdRpnkUlTNHgsEK2Zcm0yRe-__6GaFzdwzkPhT0xEgyjXbgxsho4Ctesw4fWgPC6aghCpbXZ1lHaLrwBhlZK1g_xzjKh1Q6c3Q", desc: "도감에 수집된 메뉴 중 지금 상황에 가장 잘 어울리는 따끈한 한 그릇이에요." },
+      night: { title: "수제 치즈버거", badge: "야식 맞춤 추천", img: "https://lh3.googleusercontent.com/aida/ALJJyrCEbTcT2vbyMYmm9nllMS4uLS8qHgbCEwQRYeC7n9dORKjFN-063UHWFEzYsdYbYr1N9YxTn-U6eOT6R_KPLl7TwKzylf_8tXoqGqNMryI0P2gDbU0hS92FRWaM5mrN5dQV9mCbH9tOJw5LXZuhK32Ktr2SSBkYH33aQNkORFKJqrbQUJ1MgSTa90BeAvXAyZITRiVr-lynh7Ofsrmb_Y_KOWCU7LxjQM7ZOdSNVOPn7xjkygY", desc: "밤에 먹으면 두 배로 맛있는 육즙 가득 치즈버거를 추천해요!" },
+      spicy: { title: "매콤 떡볶이", badge: "매콤한 거 추천", img: "https://lh3.googleusercontent.com/aida/ALJJyrAA_iIKizvCMOh2Wu3xFle4bFolUK4d2FIyOCDChAs5O5SXWkx_3vkmgXlCkEF_tudsn_R7Tli04Jy2rOSlP3LG_hanaNmo3lIy0w7X-xAj9Lu8EenoDbnps4Z80C59QpGVG1KTkerie1VCgA1oXu7tjhuPGROkd0V4DJoaUI2NF4od56jZxWneLM4hZZ5dN8meEV3COl04amPH55bb7zACN2J4BJtTsCtPlkwM6aLAtu_tzmp0JPtT_Q", desc: "스트레스 풀리는 달콤매콤 비법 소스의 떡볶이가 딱이에요." },
+      sweet: { title: "시원한 망고 빙수", badge: "달달한 거 추천", img: "https://lh3.googleusercontent.com/aida/ALJJyrDGequxsDgIogfq22tWZYU_lpcI0VL3GZ3a2y0fsySzqoB6gPVdKrMRe6uoXbjzID2UVmGexLhlLWHzKjWGnI-fVU0jo6-I3rFe4GJxDz7EghhnK43it4ASlDZ292hauZX_HDLciNkuJuF-mbbi6yywD3Xvb1iYIh4PaxAvnQYRkzSQrmrarv7o1-tlUoG4mx8TjxjjGazQyQ8L4jqYqA7yRZMITnKzHzBQILLXvE0A5f0f2A", desc: "입안 가득 상큼달달한 생망고가 올라간 디저트로 기분 전환해 보세요." }
+    };
+    const keys = Object.keys(menus);
+    let currentKey = 'solo';
+
+    function showMenu(key) {
+      currentKey = key;
+      const m = menus[key];
+      document.getElementById('rec-title').textContent = m.title;
+      document.getElementById('rec-badge').textContent = m.badge;
+      document.getElementById('rec-img').src = m.img;
+      document.getElementById('rec-img').alt = m.title;
+      document.getElementById('rec-desc').textContent = m.desc;
+      document.getElementById('confirm-banner').classList.add('hidden');
+    }
+
+    document.querySelectorAll('.mood-chip').forEach(chip => {
+      chip.addEventListener('click', () => {
+        document.querySelectorAll('.mood-chip').forEach(c => {
+          c.setAttribute('aria-pressed', 'false');
+          c.className = 'mood-chip inline-flex items-center px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border-2 border-light-on-surface';
+        });
+        chip.setAttribute('aria-pressed', 'true');
+        chip.className = 'mood-chip inline-flex items-center px-gutter-lg py-gutter-sm rounded-full bg-light-secondary-container text-light-on-secondary-container border-2 border-light-on-surface shadow-[0_2px_0_0_#1E1C08]';
+        showMenu(chip.dataset.mood);
+      });
+    });
+
+    document.getElementById('btn-reroll').addEventListener('click', () => {
+      const nextIdx = (keys.indexOf(currentKey) + 1) % keys.length;
+      showMenu(keys[nextIdx]);
+    });
+
+    document.getElementById('btn-confirm').addEventListener('click', () => {
+      document.getElementById('confirm-banner').classList.remove('hidden');
+    });
+  </script>
+
+
+</body></html>
